@@ -1,0 +1,74 @@
+{
+  "projects": [
+    {
+      "id": "dream-keepers",
+      "title": "Dream Keepers",
+      "category": "Character Design",
+      "year": "2026",
+      "description": "Exploración de personajes fantásticos, siluetas y lenguaje de formas para un universo de aventura.",
+      "cover": "assets/images/project-character.svg",
+      "featured": true,
+      "tools": [
+        "Character design",
+        "Shape language",
+        "Color exploration"
+      ],
+      "gallery": [
+        "assets/images/project-character.svg",
+        "assets/images/gallery-sketch.svg"
+      ]
+    },
+    {
+      "id": "cloud-garden",
+      "title": "Cloud Garden",
+      "category": "Environment Design",
+      "year": "2026",
+      "description": "Un entorno suspendido entre nubes donde la arquitectura y la naturaleza conviven.",
+      "cover": "assets/images/project-environment.svg",
+      "featured": true,
+      "tools": [
+        "Environment art",
+        "Mood & atmosphere",
+        "Worldbuilding"
+      ],
+      "gallery": [
+        "assets/images/project-environment.svg",
+        "assets/images/gallery-world.svg"
+      ]
+    },
+    {
+      "id": "odd-companions",
+      "title": "Odd Companions",
+      "category": "Character Design",
+      "year": "2025",
+      "description": "Diseño de criaturas y compañeros con siluetas expresivas y personalidad propia.",
+      "cover": "assets/images/project-creatures.svg",
+      "featured": true,
+      "tools": [
+        "Creature design",
+        "Visual development"
+      ],
+      "gallery": [
+        "assets/images/project-creatures.svg",
+        "assets/images/gallery-color.svg"
+      ]
+    },
+    {
+      "id": "relics-of-tomorrow",
+      "title": "Relics of Tomorrow",
+      "category": "Prop Design",
+      "year": "2025",
+      "description": "Diseño de objetos narrativos y artefactos para un mundo de fantasía tecnológica.",
+      "cover": "assets/images/project-props.svg",
+      "featured": true,
+      "tools": [
+        "Prop design",
+        "Material studies"
+      ],
+      "gallery": [
+        "assets/images/project-props.svg",
+        "assets/images/gallery-sketch.svg"
+      ]
+    }
+  ]
+}

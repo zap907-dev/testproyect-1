@@ -1,0 +1,1 @@
+export function projectUrl(id){return `pages/project-detail/project-detail.html?id=${encodeURIComponent(id)}`;}

@@ -1,0 +1,1 @@
+export function initAmbientBackground(){if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;document.documentElement.classList.add("ambient-motion-ready");}

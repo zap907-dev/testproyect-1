@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "Sketchbook",
+      "href": "#gallery"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Let's talk",
+      "href": "#contact"
+    }
+  ]
+}

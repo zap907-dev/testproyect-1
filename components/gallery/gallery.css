@@ -1,0 +1,2 @@
+.gallery-component{display:grid;gap:1rem}
+.gallery-item{border:0;padding:0;background:none;cursor:zoom-in}.gallery-item img{width:100%;display:block;border-radius:12px}

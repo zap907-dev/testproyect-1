@@ -1,0 +1,1 @@
+export function renderGallery(container,items=[]){container.innerHTML=items.map(item=>`<button class="gallery-item" type="button" data-src="${item.src}" data-alt="${item.alt||""}"><img src="${item.src}" alt="${item.alt||""}" loading="lazy"></button>`).join("");}
